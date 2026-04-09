@@ -1,0 +1,93 @@
+# =========================
+# Node / Package managers
+# =========================
+node_modules/
+.pnpm-store/
+.pnpm-debug.log*
+.npm/
+.yarn/
+.yarn-cache/
+.yarnrc.yml
+
+# pnpm lockfile SHOULD be committed
+# so DO NOT ignore:
+# pnpm-lock.yaml
+
+# =========================
+# Build outputs
+# =========================
+dist/
+build/
+out/
+coverage/
+.tmp/
+.temp/
+.cache/
+.eslintcache
+.vite/
+*.tsbuildinfo
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# =========================
+# OS files
+# =========================
+Thumbs.db
+.DS_Store
+
+# =========================
+# Testing
+# =========================
+coverage/
+.vitest/
+
+# =========================
+# TypeScript
+# =========================
+*.tsbuildinfo
+
+# =========================
+# Monorepo specific
+# =========================
+# local package builds
+packages/*/dist
+apps/*/dist
+
+# =========================
+# Docker
+# =========================
+docker-compose.override.yml
+*.local.yml
+
+# =========================
+# Misc
+# =========================
+*.pem
+*.pid
+*.seed

@@ -1,17 +1,22 @@
 {
-  "name": "tasks-api",
+  "name": "@fuecoco/api",
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "lint": "eslint .",
+    "lint:fix": "npm run lint -- --fix"
   },
   "dependencies": {
     "@hono/node-server": "^1.19.13",
     "hono": "^4.12.12"
   },
   "devDependencies": {
+    "@fuecoco/eslint-config": "workspace:^",
     "@types/node": "^20.11.17",
+    "eslint": "^10.2.0",
+    "eslint-plugin-format": "^2.0.1",
     "tsx": "^4.7.1",
     "typescript": "^5.8.3"
   }

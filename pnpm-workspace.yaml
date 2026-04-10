@@ -1,3 +1,5 @@
 packages:
   - apps/*
   - packages/*
+# to ensure that only packages released at least two days ago can be installed
+minimumReleaseAge: 2880

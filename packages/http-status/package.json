@@ -1,0 +1,17 @@
+{
+  "name": "@fuecoco/http-status",
+  "type": "module",
+  "version": "1.0.0",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "pnpm run lint --fix"
+  },
+  "devDependencies": {
+    "@fuecoco/eslint-config": "workspace:^",
+    "eslint": "^10.2.0",
+    "eslint-plugin-format": "^2.0.1"
+  }
+}

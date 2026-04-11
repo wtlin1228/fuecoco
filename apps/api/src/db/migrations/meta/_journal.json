@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1775925020371,
+      "tag": "0000_cynical_bloodscream",
+      "breakpoints": true
+    }
+  ]
+}

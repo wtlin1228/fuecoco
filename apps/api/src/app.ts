@@ -1,24 +1,10 @@
-import { OpenAPIHono } from "@hono/zod-openapi";
+import { configurationOpenAPI, createApp } from "@/api/lib";
+import { indexRoute } from "@/api/routes";
 
-import type { AppEnv } from "@/api/types";
+export const app = createApp();
 
-import { notFound, onError, pinoLogger } from "@/api/middlewares";
+configurationOpenAPI(app);
 
-import { serveEmojiFavicon } from "./middlewares/serve-emoji-favicon";
-
-export const app = new OpenAPIHono<AppEnv>();
-app.use(serveEmojiFavicon("🫪"));
-app.use(pinoLogger());
-
-app.get("/", (c) => {
-  return c.text("Hello Hono!");
+[indexRoute].forEach((router) => {
+  app.route("/", router);
 });
-
-app.get("/error", (c) => {
-  c.status(422);
-  c.var.logger.debug("dddd bbbb gggg");
-  throw new Error("oh no");
-});
-
-app.notFound(notFound);
-app.onError(onError);

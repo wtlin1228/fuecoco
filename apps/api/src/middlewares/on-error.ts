@@ -3,7 +3,7 @@ import type { ContentfulStatusCode } from "hono/utils/http-status";
 
 import { statusCodes } from "@fuecoco/http-status";
 
-import type { AppEnv } from "@/api/types.js";
+import type { AppEnv } from "@/api/lib";
 
 import env from "@/api/env.js";
 

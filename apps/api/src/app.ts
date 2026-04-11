@@ -1,10 +1,10 @@
 import { configurationOpenAPI, createApp } from "@/api/lib";
-import { indexRoute } from "@/api/routes";
+import { indexRoute, tasksRouter } from "@/api/routes";
 
 export const app = createApp();
 
 configurationOpenAPI(app);
 
-[indexRoute].forEach((router) => {
+[indexRoute, tasksRouter].forEach((router) => {
   app.route("/", router);
 });

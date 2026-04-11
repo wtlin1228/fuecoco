@@ -15,7 +15,7 @@ export function configurationOpenAPI(app: AppOpenAPI) {
 
   app.get("/scalar", Scalar({
     theme: "deepSpace",
-    layout: "modern",
+    layout: "classic",
     defaultHttpClient: {
       targetKey: "node",
       clientKey: "fetch",

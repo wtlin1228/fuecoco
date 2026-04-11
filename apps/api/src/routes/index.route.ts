@@ -1,7 +1,6 @@
 import { statusCodes } from "@fuecoco/http-status";
 import { createRoute } from "@hono/zod-openapi";
 
-import { jsonContent } from "@/api/helpers";
 import { createRouter } from "@/api/lib";
 import { createMessageObjectSchema } from "@/api/schemas";
 
@@ -12,10 +11,14 @@ router.openapi(createRoute({
   method: "get",
   path: "/",
   responses: {
-    [statusCodes.OK]: jsonContent(
-      createMessageObjectSchema("Fuecoco API"),
-      "Fuecoco API Index",
-    ),
+    [statusCodes.OK]: {
+      content: {
+        "application/json": {
+          schema: createMessageObjectSchema("Fuecoco API"),
+        },
+      },
+      description: "Fuecoco API Index",
+    },
   },
 }), (c) => {
   return c.json({

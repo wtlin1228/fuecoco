@@ -11,10 +11,14 @@ export function configurationOpenAPI(app: AppOpenAPI) {
       version: packageJson.version,
       title: "Fuecoco API",
     },
+  }, {
+    // prefer "oneOf" over "anyOf", see https://www.speakeasy.com/blog/openapi-tips-oneof-allof-anyof
+    // fixed here: https://github.com/asteasolutions/zod-to-openapi?tab=readme-ov-file#generation-options
+    unionPreferredType: "oneOf",
   });
 
   app.get("/scalar", Scalar({
-    theme: "deepSpace",
+    theme: "default", // deepSpace is laggy when scrolling
     layout: "classic",
     defaultHttpClient: {
       targetKey: "node",

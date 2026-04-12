@@ -8,3 +8,5 @@ export const db = drizzle({ connection: {
   url: env.DATABASE_URL,
   authToken: env.DATABASE_AUTH_TOKEN,
 }, casing: "snake_case", schema });
+
+export { insertTaskSchema, selectTasksSchema, tasksTable } from "./schema";
